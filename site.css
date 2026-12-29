@@ -5,18 +5,15 @@ button{background:none;font:inherit;border:none;padding:0}
 a:hover,button:hover{text-decoration:underline;text-underline-offset:4px}
 :focus-visible{outline:3px solid #eb8f27;outline-offset:4px}
 .wrap{width:min(90%,1150px);margin:auto}
-.row,.brand,nav,.tag,.download,.actions,#preview:not([hidden]){display:flex;align-items:center;gap:12px}
+.row,.tag,.download,.actions,#preview:not([hidden]){display:flex;align-items:center;gap:12px}
 .row{justify-content:space-between}
-header{background:white;border-bottom:1px solid #e3e8e3}
-header .row{height:82px}
-.brand{letter-spacing:-.8px;font-size:22px;font-weight:750}
-nav{gap:34px;font-size:15px}
+header.row{padding:38px 0 28px;flex-wrap:wrap}
 .outline{border:1px solid #b5c7bf;border-radius:99px;padding:9px 18px}
 a span{margin-left:6px}
 h1,h2,p{margin:0}
 h1,h2{letter-spacing:-.05em;line-height:1.09}
-h1{font-size:clamp(38px,4.1vw,56px);margin:46px 0 30px}
-h1 span{color:#129c72}
+h1{font-size:clamp(38px,4.1vw,56px);margin:0}
+
 .hero,.card{position:relative;isolation:isolate;overflow:hidden;border-radius:28px}
 .hero{color:white;background:#06352d;display:flex;align-items:center;min-height:450px}
 .hero:before{content:"";position:absolute;inset:0 0 0 27%;background:linear-gradient(90deg,#06352d 0%,rgba(6,53,45,.94) 16%,transparent 62%),url(media/temple.jpg) center 36%/cover;z-index:-2}
@@ -42,10 +39,10 @@ h1 span{color:#129c72}
 .card p{width:57%;max-width:265px;margin-bottom:25px}
 .card a{margin-top:auto}
 .scene{position:absolute;width:51%;bottom:-2px;right:-6%;z-index:-1}
-footer{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid #dae1dc;padding:38px 0 58px}
-footer h2{font-size:21px;margin-bottom:16px;letter-spacing:-.025em}
-footer a{display:block;width:fit-content;margin-top:8px;color:#08624f}
-footer p{color:#47615c}
+footer{border-top:1px solid #dae1dc;padding:36px 0 52px}
+#privacy{display:flex;align-items:center;gap:16px 32px;flex-wrap:wrap}
+footer h2{font-size:21px;letter-spacing:-.025em;margin-right:auto}
+footer a{color:#08624f}
 dialog{border:0;padding:0;background:#082e29;color:white;border-radius:18px;max-width:94vw}
 dialog::backdrop{background:#041411df}
 dialog img{width:min(90vw,44vh,420px);aspect-ratio:9/16;display:block}
@@ -58,8 +55,11 @@ body:has(dialog[open]){overflow:hidden}
 .download{padding:13px;font-size:15px}.art img{width:49%;right:4%;top:25%}.art img+img{width:52%;right:40%;top:15%}
 .card{padding:26px 22px}.scene{width:49%}.card p{width:68%}.grid{gap:16px}}
 @media(max-width:760px){
-header .row{height:68px}.brand{font-size:18px;gap:8px}.brand img{width:32px;height:32px}nav a:not(.outline){display:none}.outline{font-size:14px;padding:7px 12px}
-h1{margin:28px 0 20px}.grid,footer{grid-template-columns:1fr}.grid{margin:16px 0 34px}
+header.row{padding:24px 0 20px}
+.outline{font-size:14px;padding:7px 12px}
+h1{font-size:clamp(24px,7.5vw,38px)}
+#privacy{align-items:flex-start;flex-direction:column}
+.grid{grid-template-columns:1fr}.grid{margin:16px 0 34px}
 .hero,.card{border-radius:22px}.hero{display:block}
 .intro{width:auto;padding:28px 7% 20px}.tag img{width:46px;height:46px;border-radius:12px}
 .hero h2{font-size:clamp(31px,10vw,56px);margin:16px 0 10px}.hero p{width:100%}
@@ -68,5 +68,5 @@ h1{margin:28px 0 20px}.grid,footer{grid-template-columns:1fr}.grid{margin:16px 0
 .art img{top:17%;width:40%;right:12%;border-width:4px}.art img+img{top:6%;width:43%;right:44%}
 .actions{gap:9px;margin:20px 0 17px}.download{font-size:clamp(13px,3.6vw,16px);padding:12px 4%;gap:6px}.download svg{width:16px}
 .card{min-height:245px;padding:26px 7%}.card p{font-size:15px;width:65%}.scene{max-width:280px}.card h2{font-size:clamp(23px,6vw,30px)}
-footer{padding:28px 0 40px;gap:30px;font-size:15px}}
+footer{padding:28px 0 40px;font-size:15px}}
 @media(max-width:380px){.download{padding:11px 8px}.card p{width:75%}.art{height:190px}.hero:before{inset:52% 0 0}}
