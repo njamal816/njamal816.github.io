@@ -1,0 +1,72 @@
+*{box-sizing:border-box}
+body{margin:0;background:#fafbf8;color:#122d2b;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+a,button{color:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+button{background:none;font:inherit;border:none;padding:0}
+a:hover,button:hover{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid #eb8f27;outline-offset:4px}
+.wrap{width:min(90%,1150px);margin:auto}
+.row,.brand,nav,.tag,.download,.actions,#preview:not([hidden]){display:flex;align-items:center;gap:12px}
+.row{justify-content:space-between}
+header{background:white;border-bottom:1px solid #e3e8e3}
+header .row{height:82px}
+.brand{letter-spacing:-.8px;font-size:22px;font-weight:750}
+nav{gap:34px;font-size:15px}
+.outline{border:1px solid #b5c7bf;border-radius:99px;padding:9px 18px}
+a span{margin-left:6px}
+h1,h2,p{margin:0}
+h1,h2{letter-spacing:-.05em;line-height:1.09}
+h1{font-size:clamp(38px,4.1vw,56px);margin:46px 0 30px}
+h1 span{color:#129c72}
+.hero,.card{position:relative;isolation:isolate;overflow:hidden;border-radius:28px}
+.hero{color:white;background:#06352d;display:flex;align-items:center;min-height:450px}
+.hero:before{content:"";position:absolute;inset:0 0 0 27%;background:linear-gradient(90deg,#06352d 0%,rgba(6,53,45,.94) 16%,transparent 62%),url(media/temple.jpg) center 36%/cover;z-index:-2}
+.intro{width:51%;padding:48px 0 48px 5%}
+.tag{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.13em}
+.hero .tag{color:#a4efcc;gap:17px}
+.tag img{border-radius:16px;box-shadow:0 4px 14px #001d1755}
+.hero h2{font-size:clamp(44px,5.1vw,72px);margin:21px 0 14px}
+.hero p{font-size:18px;line-height:1.53;max-width:405px;color:#f2fbf6;width:94%}
+.actions{margin:28px 0 21px}
+.download{background:white;color:#0b302c;padding:14px 22px;border-radius:13px;gap:9px}
+.download:hover{background:#c9ffe6;text-decoration:none}
+#preview{color:#dbf9e9;font-size:15px;font-weight:600}
+.art{position:absolute;inset:0 0 0 51%;pointer-events:none;z-index:-1}
+.art img{position:absolute;width:43%;border:6px solid #102724;outline:1.5px solid #ffffffa6;box-shadow:0 18px 40px #041d2480;border-radius:12%/7%;transform:rotate(12deg);right:9%;top:15%}
+.art img+img{width:47%;transform:rotate(-9deg);right:42%;top:9%}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:24px 0 54px}
+.card{padding:38px 6.7%;display:flex;align-items:start;flex-direction:column;min-height:270px}
+.rewards{background:#fff0dc;color:#472907}
+.noor{background:#e6edff;color:#162c5e}
+.card .tag{opacity:.78}
+.card h2{font-size:clamp(24px,2.35vw,34px);margin:14px 0}
+.card p{width:57%;max-width:265px;margin-bottom:25px}
+.card a{margin-top:auto}
+.scene{position:absolute;width:51%;bottom:-2px;right:-6%;z-index:-1}
+footer{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px solid #dae1dc;padding:38px 0 58px}
+footer h2{font-size:21px;margin-bottom:16px;letter-spacing:-.025em}
+footer a{display:block;width:fit-content;margin-top:8px;color:#08624f}
+footer p{color:#47615c}
+dialog{border:0;padding:0;background:#082e29;color:white;border-radius:18px;max-width:94vw}
+dialog::backdrop{background:#041411df}
+dialog img{width:min(90vw,44vh,420px);aspect-ratio:9/16;display:block}
+dialog form{position:absolute;right:8px;top:8px}
+dialog button{background:#062d29ed;color:white;border-radius:99px;font-size:24px;width:42px;height:42px}
+dialog .row{padding:8px;font-size:14px;gap:1px}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:950px){
+.hero{min-height:405px}.intro{padding:34px 0 34px 4%;width:54%}.hero p{font-size:16px}
+.download{padding:13px;font-size:15px}.art img{width:49%;right:4%;top:25%}.art img+img{width:52%;right:40%;top:15%}
+.card{padding:26px 22px}.scene{width:49%}.card p{width:68%}.grid{gap:16px}}
+@media(max-width:760px){
+header .row{height:68px}.brand{font-size:18px;gap:8px}.brand img{width:32px;height:32px}nav a:not(.outline){display:none}.outline{font-size:14px;padding:7px 12px}
+h1{margin:28px 0 20px}.grid,footer{grid-template-columns:1fr}.grid{margin:16px 0 34px}
+.hero,.card{border-radius:22px}.hero{display:block}
+.intro{width:auto;padding:28px 7% 20px}.tag img{width:46px;height:46px;border-radius:12px}
+.hero h2{font-size:clamp(31px,10vw,56px);margin:16px 0 10px}.hero p{width:100%}
+.hero:before{inset:42% 0 0;background:linear-gradient(#06352d 0%,transparent 55%),url(media/temple.jpg) center 24%/cover}
+.art{position:relative;inset:auto;height:clamp(215px,60vw,350px);max-width:515px;margin:auto}
+.art img{top:17%;width:40%;right:12%;border-width:4px}.art img+img{top:6%;width:43%;right:44%}
+.actions{gap:9px;margin:20px 0 17px}.download{font-size:clamp(13px,3.6vw,16px);padding:12px 4%;gap:6px}.download svg{width:16px}
+.card{min-height:245px;padding:26px 7%}.card p{font-size:15px;width:65%}.scene{max-width:280px}.card h2{font-size:clamp(23px,6vw,30px)}
+footer{padding:28px 0 40px;gap:30px;font-size:15px}}
+@media(max-width:380px){.download{padding:11px 8px}.card p{width:75%}.art{height:190px}.hero:before{inset:52% 0 0}}
